@@ -1,0 +1,20 @@
+{
+  "nome": "GUSTAVO",
+  "cargo": "Desenvolvedor full-stack",
+  "local": "Guarapuava, PR",
+  "linkedin": "https://www.linkedin.com/in/gustavo-henrique-fran%C3%A7a-8a6a93291",
+  "sobre": [
+    ["estudando Java/Spring", "hoje"],
+    ["feat: Checkpoint, API em NestJS sincronizada com a Steam", "out 2026"],
+    ["feat: desenvolvedor full-stack na K13 Web", "ago 2026"],
+    ["feat: Lumina Influence AI, meu TCC", "mai 2026"],
+    ["feat: Conexão Metodista, app da comunidade, em dupla", "2026"],
+    ["init: Engenharia de Software, Campo Real", "2022"]
+  ],
+  "projetos": [
+    { "id": "lumina", "nome": "Lumina Influence AI", "selo": "no ar", "link": "https://lumina.gustavofranca.tech", "texto": ["Auditoria de marketing de influência em que", "nenhum número aparece sem origem."], "tags": ["React", "Flask", "PostgreSQL"] },
+    { "id": "checkpoint", "nome": "Checkpoint", "selo": "API", "link": "https://github.com/gustavoofranca/Checkpoint-NestJS", "texto": ["Catálogo de jogos sincronizado com a Steam,", "com avaliações e biblioteca pessoal."], "tags": ["NestJS", "Prisma", "Redis"] },
+    { "id": "conexao", "nome": "Conexão Metodista", "selo": "no ar", "link": "https://www.conexaometodista.com.br", "texto": ["App da comunidade metodista, feito em dupla", "num projeto de extensão."], "tags": ["React", "TypeScript", "Supabase"] },
+    { "id": "prime-edu", "nome": "Prime Edu", "selo": "mobile", "link": "https://github.com/gustavoofranca/projeto-flutter-escola", "texto": ["App escolar para alunos e professores, com", "turmas, avisos, calendário e biometria."], "tags": ["Flutter", "Dart"] }
+  ]
+}
