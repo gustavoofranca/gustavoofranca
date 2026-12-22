@@ -1,0 +1,96 @@
+{
+  "nome": "GUSTAVO",
+  "frase": [
+    "Coisas que funcionam.",
+    "E que duram."
+  ],
+  "cargo": "Desenvolvedor full-stack na K13 Web",
+  "local": "Guarapuava, PR",
+  "linkedin": "https://www.linkedin.com/in/gustavo-henrique-franca",
+  "secoes": {
+    "sobre": [
+      "Sobre",
+      "Curso Software.",
+      "Construo produto."
+    ],
+    "projetos": [
+      "Projetos",
+      "Do problema real",
+      "ao que está no ar."
+    ],
+    "stack": [
+      "Stack",
+      "A ferramenta certa,",
+      "não a da moda."
+    ]
+  },
+  "contato": [
+    "Vamos conversar.",
+    "Me chama no LinkedIn"
+  ],
+  "projetos": [
+    {
+      "id": "lumina",
+      "nome": "Lumina Influence AI",
+      "link": "https://lumina.gustavofranca.tech",
+      "texto": "Auditoria de influência, com origem em cada número.",
+      "info": "No ar · React, Flask"
+    },
+    {
+      "id": "checkpoint",
+      "nome": "Checkpoint",
+      "link": "https://github.com/gustavoofranca/Checkpoint-NestJS",
+      "texto": "Catálogo de jogos sincronizado com a Steam.",
+      "info": "API · NestJS, Redis"
+    },
+    {
+      "id": "conexao-metodista",
+      "nome": "Conexão Metodista",
+      "link": "https://www.conexaometodista.com.br",
+      "texto": "App da comunidade metodista, feito em dupla.",
+      "info": "No ar · React, Supabase"
+    },
+    {
+      "id": "prime-edu",
+      "nome": "Prime Edu",
+      "link": "https://github.com/gustavoofranca/projeto-flutter-escola",
+      "texto": "App escolar para alunos e professores.",
+      "info": "Mobile · Flutter"
+    }
+  ],
+  "stack": {
+    "Front-end": [
+      "React",
+      "Angular",
+      "Vue",
+      "TypeScript",
+      "JavaScript",
+      "HTML & CSS",
+      "Tailwind"
+    ],
+    "Back-end": [
+      "Node.js",
+      "NestJS",
+      "Python",
+      "Flask",
+      "PHP",
+      "Laravel",
+      "Java"
+    ],
+    "CMS e mobile": [
+      "WordPress",
+      "Strapi",
+      "Flutter"
+    ],
+    "Dados e infra": [
+      "PostgreSQL",
+      "Supabase",
+      "Firebase",
+      "Redis",
+      "Docker",
+      "Linux",
+      "Git"
+    ]
+  },
+  "efeito": "respirar"
+}
