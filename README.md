@@ -1,6 +1,8 @@
 <!-- Gerado por profile/render.mjs. Edite profile/config.json ou o próprio script. -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/topo-dark.svg"><img src="profile/cards/topo-light.svg" width="100%" alt="Gustavo Henrique França. Coisas que funcionam. E que duram. Desenvolvedor full-stack na K13 Web, Guarapuava, PR"></picture>
 
+<p align="center"><b>Portfólio com os estudos de caso:</b> <a href="https://gustavofranca.tech">gustavofranca.tech</a></p>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/secao-sobre-dark.svg"><img src="profile/cards/secao-sobre-light.svg" width="100%" alt="Sobre · Curso Software. · Construo produto."></picture>
 
 Sou desenvolvedor full-stack e estudo Engenharia de Software na Campo Real. Começo pelo dado, testo o que quebra e escrevo código para quem vem depois. Hoje estou aprendendo Java/Spring.
@@ -14,7 +16,7 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software na Campo Real. Come
 <a href="https://github.com/gustavoofranca/projeto-flutter-escola"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projeto-prime-edu-dark.svg"><img src="profile/cards/projeto-prime-edu-light.svg" width="49%" alt="Prime Edu. App escolar para alunos e professores. Mobile · Flutter"></picture></a>
 </p>
 
-**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Rental App](https://github.com/gustavoofranca/rental-app) e [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
+**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/secao-stack-dark.svg"><img src="profile/cards/secao-stack-light.svg" width="100%" alt="Stack · A ferramenta certa, · não a da moda."></picture>
 
@@ -26,6 +28,8 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software na Campo Real. Come
 <summary>English</summary>
 
 I'm Gustavo, a full-stack developer at K13 Web and a Software Engineering student at Campo Real, in Guarapuava, Brazil. I start with the data, test what can break and write code for whoever comes next. I'm currently learning Java/Spring.
+
+**Portfolio:** [gustavofranca.tech/en](https://gustavofranca.tech/en)
 
 - **[Lumina Influence AI](https://lumina.gustavofranca.tech):** SaaS for auditing influencer marketing, where no number appears without a source. My capstone project.
 - **[Checkpoint](https://github.com/gustavoofranca/Checkpoint-NestJS):** game catalog API kept in sync with the Steam store, with reviews and personal libraries.
