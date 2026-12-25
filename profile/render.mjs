@@ -81,6 +81,8 @@ const sec = (id) => pic(`secao-${id}`, cfg.secoes[id].join(' · '));
 writeFileSync(new URL('../README.md', dir), `<!-- Gerado por profile/render.mjs. Edite profile/config.json ou o próprio script. -->
 ${pic('topo', `Gustavo Henrique França. ${cfg.frase.join(' ')} ${cfg.cargo}, ${cfg.local}`)}
 
+<p align="center"><b>Portfólio com os estudos de caso:</b> <a href="${cfg.site}">${new URL(cfg.site).host}</a></p>
+
 ${sec('sobre')}
 
 Sou desenvolvedor full-stack e estudo Engenharia de Software na Campo Real. Começo pelo dado, testo o que quebra e escrevo código para quem vem depois. Hoje estou aprendendo Java/Spring.
@@ -103,6 +105,8 @@ ${pic('stack', `Stack: ${Object.values(cfg.stack).flat().join(', ')}`)}
 <summary>English</summary>
 
 I'm Gustavo, a full-stack developer at K13 Web and a Software Engineering student at Campo Real, in Guarapuava, Brazil. I start with the data, test what can break and write code for whoever comes next. I'm currently learning Java/Spring.
+
+**Portfolio:** [${new URL(cfg.site).host}/en](${cfg.site}/en)
 
 - **[Lumina Influence AI](https://lumina.gustavofranca.tech):** SaaS for auditing influencer marketing, where no number appears without a source. My capstone project.
 - **[Checkpoint](https://github.com/gustavoofranca/Checkpoint-NestJS):** game catalog API kept in sync with the Steam store, with reviews and personal libraries.
