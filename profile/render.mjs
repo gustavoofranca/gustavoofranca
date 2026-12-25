@@ -93,7 +93,7 @@ ${sec('projetos')}
 ${cfg.projetos.map((p) => `<a href="${p.link}">${pic(`projeto-${p.id}`, `${p.nome}. ${p.texto} ${p.info}`, '49%')}</a>`).join('\n')}
 </p>
 
-**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Rental App](https://github.com/gustavoofranca/rental-app) e [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
+**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
 
 ${sec('stack')}
 

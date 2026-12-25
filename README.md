@@ -16,7 +16,7 @@ Sou desenvolvedor full-stack e estudo Engenharia de Software na Campo Real. Come
 <a href="https://github.com/gustavoofranca/projeto-flutter-escola"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projeto-prime-edu-dark.svg"><img src="profile/cards/projeto-prime-edu-light.svg" width="49%" alt="Prime Edu. App escolar para alunos e professores. Mobile · Flutter"></picture></a>
 </p>
 
-**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Rental App](https://github.com/gustavoofranca/rental-app) e [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
+**Código do Lumina:** [API](https://github.com/gustavoofranca/Lumina-influence-AI-BE) e [painel](https://github.com/gustavoofranca/Lumina-influence-AI-FE). **Mais projetos:** [Restaurant Management](https://github.com/gustavoofranca/restaurant-management-system).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/secao-stack-dark.svg"><img src="profile/cards/secao-stack-light.svg" width="100%" alt="Stack · A ferramenta certa, · não a da moda."></picture>
 
